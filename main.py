@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "It was already falling in spirit; I merely helped it achieve "
-    "its destiny, and gravity already signed the confession."
+    "It was blocking my view of nothing, dinner was two minutes late, "
+    "and I don't negotiate with empty bowls."
 )
 
 
